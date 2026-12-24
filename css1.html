@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Registration Form</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    form {
+      width: 350px;
+      margin: 20px auto;
+    }
+
+    h2 {
+      text-align: center;
+    }
+
+    /* Wrapper that holds one icon + one input */
+    .field {
+      position: relative;
+      margin-bottom: 18px;
+    }
+
+    /* Icon placed inside the input box */
+    .field i {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: #333;
+    }
+
+    /* Input with space on the left for the icon */
+    .field input {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 10px 10px 10px 38px;
+      border: 1px solid #999;
+      font-size: 14px;
+    }
+
+    /* First name and last name side by side with a gap */
+    .name-row {
+      display: flex;
+      gap: 15px;
+    }
+
+    .name-row .field {
+      flex: 1;
+    }
+
+    select {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 10px;
+      margin-bottom: 18px;
+      border: 1px solid #999;
+      font-size: 14px;
+    }
+
+    input[type="submit"] {
+      width: 100%;
+      padding: 10px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <form action="#" method="post">
+
+    <h2>Responsive Registration <br>Form</h2>
+
+    <!-- Email -->
+    <div class="field">
+      <i class="fa fa-envelope"></i>
+      <input type="email" name="email" placeholder="Email" required>
+    </div>
+
+    <!-- Password -->
+    <div class="field">
+      <i class="fa fa-lock"></i>
+      <input type="password" name="password" placeholder="Password" required>
+    </div>
+
+    <!-- Re-type Password -->
+    <div class="field">
+      <i class="fa fa-lock"></i>
+      <input type="password" name="repassword" placeholder="Re-type Password" required>
+    </div>
+
+    <!-- First Name and Last Name -->
+    <div class="name-row">
+      <div class="field">
+        <i class="fa fa-user"></i>
+        <input type="text" name="firstname" placeholder="First Name" required>
+      </div>
+
+      <div class="field">
+        <i class="fa fa-user"></i>
+        <input type="text" name="lastname" placeholder="Last Name" required>
+      </div>
+    </div>
+
+    <!-- Gender -->
+    <p>
+      <input type="radio" id="male" name="gender" value="male">
+      <label for="male">Male</label>
+
+      <input type="radio" id="female" name="gender" value="female">
+      <label for="female">Female</label>
+    </p>
+
+    <!-- Country -->
+    <select name="country" required>
+      <option value="">Select a country</option>
+      <option value="india">India</option>
+      <option value="usa">United States</option>
+      <option value="uk">United Kingdom</option>
+      <option value="canada">Canada</option>
+      <option value="australia">Australia</option>
+    </select>
+
+    <!-- Checkboxes -->
+    <p>
+      <input type="checkbox" id="terms" name="terms" required>
+      <label for="terms">I agree with terms and conditions</label>
+    </p>
+
+    <p>
+      <input type="checkbox" id="newsletter" name="newsletter">
+      <label for="newsletter">I want to receive the newsletter</label>
+    </p>
+
+    <!-- Submit -->
+    <input type="submit" value="Register">
+
+  </form>
+
+</body>
+</html>
